@@ -1,0 +1,41 @@
+task,version,accuracy,f1_macro,mae,rmse,r2,algorithm
+classification,sklearn baseline,0.9046242774566474,0.6902412543428778,,,,KNN
+regression,sklearn baseline,,,7.851166666666665,40.141440349510795,0.09228510709684412,KNN
+classification,sklearn improved,0.953757225433526,0.8855030905952396,,,,KNN
+regression,sklearn improved,,,6.152485236370136,38.06920611786394,0.18358458138287415,KNN
+classification,own baseline,0.9075144508670521,0.7223602367716271,,,,KNN
+regression,own baseline,,,7.851166666666665,40.141440349510795,0.09228510709684412,KNN
+classification,own improved,0.9393063583815029,0.8619262527661089,,,,KNN
+regression,own improved,,,6.152485236370134,38.06920611786394,0.18358458138287426,KNN
+classification,sklearn baseline,0.9017341040462428,0.7872574676182924,,,,Regression
+regression,sklearn baseline,,,8.048532765634608,34.20858281514453,0.34077491792638137,Regression
+classification,sklearn improved,0.9393063583815029,0.888491049447668,,,,Regression
+regression,sklearn improved,,,8.044178155207248,34.3084616277876,0.33691981880240907,Regression
+classification,own baseline,0.9017341040462428,0.7814087172125799,,,,Regression
+regression,own baseline,,,8.180010175915005,34.41159122183353,0.3329274527821411,Regression
+classification,own improved,0.9248554913294798,0.8569351523896979,,,,Regression
+regression,own improved,,,8.18001017564713,34.41159122167208,0.3329274527884005,Regression
+classification,sklearn baseline,0.8872832369942196,0.5897015352952578,,,,Decision Tree
+regression,sklearn baseline,,,5.699140172594567,34.45903836786361,0.33108664812157007,Decision Tree
+classification,sklearn improved,0.9913294797687862,0.9760230023237229,,,,Decision Tree
+regression,sklearn improved,,,5.099839654263135,29.843799281928924,0.49826802589870833,Decision Tree
+classification,own baseline,0.8872832369942196,0.5897015352952578,,,,Decision Tree
+regression,own baseline,,,5.6892235059279,34.68367195436343,0.3223371196627678,Decision Tree
+classification,own improved,0.9884393063583815,0.9636181222575525,,,,Decision Tree
+regression,own improved,,,5.099839654263135,29.843799281928924,0.49826802589870833,Decision Tree
+classification,sklearn baseline,0.8410404624277457,0.434562969924812,,,,Random Forest
+regression,sklearn baseline,,,6.363031855935789,33.43057130747958,0.3704196647768293,Random Forest
+classification,sklearn improved,0.976878612716763,0.9455068850902184,,,,Random Forest
+regression,sklearn improved,,,5.400852742070169,31.599710632017057,0.437490619927001,Random Forest
+classification,own baseline,0.8497109826589595,0.4148911798396334,,,,Random Forest
+regression,own baseline,,,6.241788627063747,33.30750200165778,0.37504653132218124,Random Forest
+classification,own improved,0.9682080924855492,0.8870490537157203,,,,Random Forest
+regression,own improved,,,5.26146270792061,30.0004446305666,0.49298718059464386,Random Forest
+classification,sklearn baseline,0.8786127167630058,0.46720619282195636,,,,Gradient Boosting
+regression,sklearn baseline,,,6.167184677470401,30.90329365624499,0.46201137273114756,Gradient Boosting
+classification,sklearn improved,1.0,1.0,,,,Gradient Boosting
+regression,sklearn improved,,,4.981384589998478,28.81487198783821,0.5322681472020623,Gradient Boosting
+classification,own baseline,0.6994219653179191,0.20578231292517007,,,,Gradient Boosting
+regression,own baseline,,,6.167184677470405,30.90329365624499,0.46201137273114756,Gradient Boosting
+classification,own improved,0.930635838150289,0.7765133097264063,,,,Gradient Boosting
+regression,own improved,,,5.000995580954287,28.875095474872865,0.5303109717958735,Gradient Boosting
